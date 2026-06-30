@@ -6,6 +6,31 @@ _Create and run a GitHub Actions workflow._
 
 </header>
 
+## Triage policy
+
+### Priority levels
+
+- **P0 (Critical now):** Outage, data loss, or active security incident. Respond immediately.
+- **P1 (Urgent):** Major user impact or core flow blocked. Fix ASAP.
+- **P2 (Normal):** Important issue with a workaround. Schedule soon.
+- **P3 (Planned):** Minor bug or polish work. Schedule normally.
+
+### Default Severity → Priority mapping
+
+| Severity | Default Priority |
+| --- | --- |
+| Sev 0 | P0 |
+| Sev 1 | P1 |
+| Sev 2 | P2 |
+| Sev 3 | P3 |
+
+### How to triage in 60 seconds
+
+1. Confirm impact (who is affected, what is broken).
+2. Assign **Severity** and set default **Priority** from the table.
+3. Set owner + next action (investigate, fix, or schedule).
+4. Update title/status so the queue is actionable.
+
 ## Step 1: Create a workflow file
 
 _Welcome to "Hello GitHub Actions"! :wave:_
